@@ -1,9 +1,10 @@
 <h1 align="center">
-🌍 <b>AGENT2WORLD: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback</b> 🌍
+🌍 <b>Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback</b> 🌍
 </h1>
 
 <div align="center">
 
+[![Paper](https://img.shields.io/badge/Paper-PDF-B31B1B?logo=adobeacrobatreader&style=flat-square)](assets/paper.pdf)
 [![Documentation][docs-image]][docs-url]
 [![Hugging Face][huggingface-image]][huggingface-url]
 [![Stars][star-image]][star-url]
@@ -323,7 +324,6 @@ Contributions are welcome via Pull Requests or Issues: code improvements, toolki
 If this project helps your research or engineering, please cite:
 
 ```bibtex
-等待添加
 ```
 
 ## License
