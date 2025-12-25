@@ -328,7 +328,7 @@ If this project helps your research or engineering, please cite:
 
 ## License
 
-This repository is distributed under Apache License 2.0. See `LICENSE` for details.
+See `LICENSE` for details.
 
 ## ⭐ Star History
 
